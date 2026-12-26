@@ -1,0 +1,20 @@
+# Core AI & Voice
+google-genai>=3.7.0
+openai>=1.0.0
+python-dotenv>=1.0.0
+numpy>=1.26.0
+sounddevice>=0.5.0
+pyserial>=3.5
+requests>=2.31.0
+
+# Telegram (Personal Account)
+telethon>=1.36.0
+
+# Google Calendar & Gmail OAuth2
+google-api-python-client>=2.100.0
+google-auth>=2.29.0
+google-auth-oauthlib>=1.2.0
+
+# Timezone & Notebook Runtime
+tzdata>=2024.1
+ipykernel>=6.29.0

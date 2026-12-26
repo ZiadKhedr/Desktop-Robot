@@ -1,0 +1,25 @@
+# Secrets & Auth Tokens
+.env
+telegram_contacts.json
+*.session
+*.session-journal
+telegram_user.session.txt
+google_credentials.json
+credentials.json
+client_secret*.json
+google_token.json
+
+# Python & Jupyter
+.venv/
+venv/
+__pycache__/
+*.pyc
+*.pyo
+.ipynb_checkpoints/
+
+# Recorded / Test Audio
+*.wav
+
+# OS & Editor
+.DS_Store
+Thumbs.db
